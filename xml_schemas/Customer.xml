@@ -1,0 +1,15 @@
+<schema table="Customer">
+    <column name="CustomerId" type="INTEGER" description="Primary key, unique ID for each customer"/>
+    <column name="FirstName" type="TEXT" description="Customer's first name"/>
+    <column name="LastName" type="TEXT" description="Customer's last name"/>
+    <column name="Company" type="TEXT" description="Company associated with the customer"/>
+    <column name="Address" type="TEXT" description="Street address"/>
+    <column name="City" type="TEXT" description="City of residence"/>
+    <column name="State" type="TEXT" description="State or region"/>
+    <column name="Country" type="TEXT" description="Country of residence"/>
+    <column name="PostalCode" type="TEXT" description="Postal code"/>
+    <column name="Phone" type="TEXT" description="Customer's phone number"/>
+    <column name="Fax" type="TEXT" description="Fax number"/>
+    <column name="Email" type="TEXT" description="Customer's email address"/>
+    <column name="SupportRepId" type="INTEGER" description="Foreign key to Employees table"/>
+</schema>

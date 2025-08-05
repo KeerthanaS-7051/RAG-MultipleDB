@@ -1,0 +1,7 @@
+<schema table="InvoiceLine">
+    <column name="InvoiceLineId" type="INTEGER" description="Primary key, unique ID for each invoice line item"/>
+    <column name="InvoiceId" type="INTEGER" description="Foreign key to Invoices table"/>
+    <column name="TrackId" type="INTEGER" description="Foreign key to Tracks table"/>
+    <column name="UnitPrice" type="REAL" description="Price per unit"/>
+    <column name="Quantity" type="INTEGER" description="Number of units sold"/>
+</schema>

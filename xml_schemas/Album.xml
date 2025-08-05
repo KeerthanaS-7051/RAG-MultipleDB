@@ -1,0 +1,5 @@
+<schema table="Album">
+    <column name="AlbumId" type="INTEGER" description="Primary key, unique ID for each album"/>
+    <column name="Title" type="TEXT" description="Title of the album"/>
+    <column name="ArtistId" type="INTEGER" description="Foreign key to Artists table"/>
+</schema>

@@ -1,0 +1,4 @@
+<schema table="Genre">
+    <column name="GenreId" type="INTEGER" description="Primary key, unique ID for each genre"/>
+    <column name="Name" type="TEXT" description="Name of the music genre"/>
+</schema>

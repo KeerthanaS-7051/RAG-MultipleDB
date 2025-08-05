@@ -1,0 +1,4 @@
+<schema table="MediaType">
+    <column name="MediaTypeId" type="INTEGER" description="Primary key, unique ID for each media type"/>
+    <column name="Name" type="TEXT" description="Name of the media format (e.g., MPEG, AAC)"/>
+</schema>

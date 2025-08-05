@@ -1,0 +1,17 @@
+<schema table="Employee">
+    <column name="EmployeeId" type="INTEGER" description="Primary key, unique ID for each employee"/>
+    <column name="LastName" type="TEXT" description="Employee's last name"/>
+    <column name="FirstName" type="TEXT" description="Employee's first name"/>
+    <column name="Title" type="TEXT" description="Job title"/>
+    <column name="ReportsTo" type="INTEGER" description="Manager's EmployeeId"/>
+    <column name="BirthDate" type="TEXT" description="Date of birth"/>
+    <column name="HireDate" type="TEXT" description="Hire date"/>
+    <column name="Address" type="TEXT" description="Street address"/>
+    <column name="City" type="TEXT" description="City of residence"/>
+    <column name="State" type="TEXT" description="State or region"/>
+    <column name="Country" type="TEXT" description="Country of residence"/>
+    <column name="PostalCode" type="TEXT" description="Postal code"/>
+    <column name="Phone" type="TEXT" description="Phone number"/>
+    <column name="Fax" type="TEXT" description="Fax number"/>
+    <column name="Email" type="TEXT" description="Employee's email address"/>
+</schema>

@@ -1,0 +1,11 @@
+<schema table="Invoice">
+    <column name="InvoiceId" type="INTEGER" description="Primary key, unique ID for each invoice"/>
+    <column name="CustomerId" type="INTEGER" description="Foreign key to Customers table"/>
+    <column name="InvoiceDate" type="TEXT" description="Date of the invoice"/>
+    <column name="BillingAddress" type="TEXT" description="Billing street address"/>
+    <column name="BillingCity" type="TEXT" description="Billing city"/>
+    <column name="BillingState" type="TEXT" description="Billing state"/>
+    <column name="BillingCountry" type="TEXT" description="Billing country"/>
+    <column name="BillingPostalCode" type="TEXT" description="Billing postal code"/>
+    <column name="Total" type="REAL" description="Total amount of the invoice"/>
+</schema>

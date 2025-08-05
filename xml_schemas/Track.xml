@@ -1,0 +1,11 @@
+<schema table="Track">
+    <column name="TrackId" type="INTEGER" description="Primary key, unique ID for each track"/>
+    <column name="Name" type="TEXT" description="Track name"/>
+    <column name="AlbumId" type="INTEGER" description="Foreign key to Albums table"/>
+    <column name="MediaTypeId" type="INTEGER" description="Foreign key to MediaTypes table"/>
+    <column name="GenreId" type="INTEGER" description="Foreign key to Genres table"/>
+    <column name="Composer" type="TEXT" description="Composer of the track"/>
+    <column name="Milliseconds" type="INTEGER" description="Duration of the track in milliseconds"/>
+    <column name="Bytes" type="INTEGER" description="Size of the track file in bytes"/>
+    <column name="UnitPrice" type="REAL" description="Price of the track"/>
+</schema>

@@ -1,0 +1,4 @@
+<schema table="PlaylistTrack">
+    <column name="PlaylistId" type="INTEGER" description="Foreign key to Playlists table"/>
+    <column name="TrackId" type="INTEGER" description="Foreign key to Tracks table"/>
+</schema>
