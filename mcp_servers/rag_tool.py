@@ -34,7 +34,7 @@ class RAGTool(Tool):
             memory.append({"role": "user", "content": question})
             memory.append({"role": "assistant", "content": answer})
             memory_store.save_turn(session_id, question, answer, tables_used)
-
+            
             return {"answer": answer, "sql_query": sql_query, "tables_used": tables_used}
         except Exception as e:
             return {"answer": f"RAGTool failed: {e}", "sql_query": None, "tables_used": []}

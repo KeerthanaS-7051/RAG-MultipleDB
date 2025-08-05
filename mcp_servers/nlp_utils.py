@@ -83,7 +83,6 @@ Task:
 
 User question: {user_question}
 """
-
         response = requests.post(
             "https://api.together.xyz/v1/chat/completions",
             headers={"Authorization": f"Bearer {TOGETHER_API_KEY}"},
@@ -120,7 +119,7 @@ Conversation so far:
 Please provide the answer as a clear table in Markdown format if the result has rows and columns.
 If there are too many rows, summarize the first 10.
 """
-
+        
         response = requests.post(
             "https://api.together.xyz/v1/chat/completions",
             headers={"Authorization": f"Bearer {TOGETHER_API_KEY}"},
